@@ -26,7 +26,6 @@ De esta forma, se puede visualizar claramente la diferencia de eficiencia entre 
 
 - 📌 Código fuente en Java.  
 - 🖼️ Capturas de la ejecución.  
-- 📖 Documentación como parte de la entrega para la **actividad semana 05**.  
 
 ---
 
